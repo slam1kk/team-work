@@ -9,7 +9,11 @@ def divide(a, b):
 def multiply(a, b):
     return a * b
 
-print("Калькулятор запущен")
-print("Сумма:", add(10, 5))
-print("Деление:", divide(10, 2))
-print("Умножение:", multiply(10, 5))
+def run():
+    print("=== Старт калькулятора ===")
+    print("Сумма:", add(10, 5))
+    print("Деление:", divide(10, 2))
+    print("Умножение:", multiply(10, 5))
+
+if __name__ == "__main__":
+    run()
